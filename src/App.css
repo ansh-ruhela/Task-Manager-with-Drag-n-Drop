@@ -1,0 +1,36 @@
+.appHeader{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.appMain{
+  display: flex;
+  /* flex-direction: row; */
+  justify-content: space-around;
+  /* align-items: center; */ /*iski waza se baki sections ki heading niche shift hori ha*/
+
+  /* video wale ne kiya 
+  justify-content: center;
+  align-items: center;
+  width: 100%; */
+}
+
+section{
+  width: 26%;
+}
+
+/* mujhe iski jaroorat nhi qki mene space around kiya hua hai
+section{
+  width: 33%;
+  height: 400px;
+  margin: 0px 10px;
+} */
+
+/* video wale ne section me task column alag se bnaye hai  */
+/* .todoCol .doingCol .doneCol{  3no ko alag alag backgound color 
+  background-color: aqua;
+  padding: 10px 0px;
+} */
+
